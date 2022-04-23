@@ -7,6 +7,8 @@ Datenhaltung
 Eigenentwicklung vs Dashboard Tool?
 * Unentschieden
 * Option: Apache Superset
+* Mischung: Angular App, welche die Superset Elemente einbettet
+  * Öffentliche DB, Readonly User
 
 Was wollen wir darstellen?
 * Zeitabhängige Zusammenhänge
