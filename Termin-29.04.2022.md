@@ -1,4 +1,4 @@
-# Bis zu diesen Termin wurde bereits erledigt:
+## Bis zu diesen Termin wurde bereits erledigt:
 * Tagesschau-Crawler erstellt
   * Abrufen via tagesschau.de/api/v2
   * Speichern der Einträge in MongoDB
@@ -11,7 +11,7 @@
 * docker-compose für MongoDB, PostgresDB und PGAdmin
 * Crawling gestartet: Aktuell > 4000 Einträge vorhanden
 
-# Heute:
+## Heute:
 * Suche nach weiteren APIs, um ebenfalls Daten von private Nachrichtenkanälen abrufen zu können
   * NEWS-API: ![NEWS-API Kanäle](https://statisquo.de/wp-content/uploads/2018/05/sources.png)
 
