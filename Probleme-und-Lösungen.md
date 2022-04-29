@@ -6,7 +6,7 @@
 ## NEWS-API
 ### Request-Limit
 * Das Request Limit beträgt 100 Requests pro Tag
-* **Idee:** Neuen API_KEY generieren
+* **Idee:** Automatisiert neuen API_KEY generieren
 
 ### Pagesize
 * Maximal 100 Einträge pro Request
