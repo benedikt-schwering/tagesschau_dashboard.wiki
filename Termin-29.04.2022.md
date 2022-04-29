@@ -14,4 +14,5 @@
 ## Heute:
 * Suche nach weiteren APIs, um ebenfalls Daten von private Nachrichtenkanälen abrufen zu können
   * NEWS-API: ![NEWS-API Kanäle](https://statisquo.de/wp-content/uploads/2018/05/sources.png)
+* Crawler für NEWS-API geschrieben und gestartet
 
