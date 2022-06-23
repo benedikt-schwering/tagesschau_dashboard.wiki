@@ -11,7 +11,7 @@
   * pro IP pro Tag nur 4 erstellbar mit CAPTCHA
 * **Idee** Ein paar erstellen und damit durchwechseln
   * Ein API-Key der fortlaufend nach vorne in 15 Minuten Intervallen Nachrichten holt
-  * ein paar die einmal am Tag nach in die Vergangenheit gerichtet jeweils 100 mal 15 min Intervalle Nachrichten sammeln
+  * ein paar API-Keys, die einmal am Tag nach in die Vergangenheit gerichtet jeweils 100 mal 15 min Intervalle Nachrichten sammeln
   * die 4 übrigen Anfragen (100 pro Tag Limit 96 für die 15 Min Intervalle) vom ersten API-Key für Fehler nutzen
     * Fehler bedeutet API-Key Limit erreicht oder mehr wie 100 Ergebnisse in der Antwort
 ### Pagesize
